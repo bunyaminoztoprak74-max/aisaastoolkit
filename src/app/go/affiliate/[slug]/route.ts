@@ -14,12 +14,21 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   const requestedSource = requestUrl.searchParams.get("source") ?? "direct";
   const source = requestedSource.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40) || "direct";
   const isBot = BOT_PATTERN.test(request.headers.get("user-agent") ?? "");
-  const destination = new URL(tool.affiliateUrl);
+  if (isBot) {
+    return new NextResponse(
+      `<!doctype html><html><head><meta name="robots" content="noindex,nofollow"><title>${tool.name}</title></head><body><p>Redirect disabled for automated crawlers.</p></body></html>`,
+      { status: 200, headers: { "content-type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex, nofollow" } }
+    );
+  }
 
-  destination.searchParams.set("utm_source", isBot ? `${source}_bot` : source);
+  const destination = new URL(tool.affiliateUrl);
+  destination.searchParams.set("utm_source", source);
   destination.searchParams.set("utm_medium", "rss");
-  destination.searchParams.set("utm_campaign", isBot ? "aisaastoolkit_affiliate_feed_bot" : "aisaastoolkit_affiliate_feed");
+  destination.searchParams.set("utm_campaign", "aisaastoolkit_affiliate_feed");
   destination.searchParams.set("utm_content", tool.slug);
 
-  return NextResponse.redirect(destination, 307);
+  return NextResponse.redirect(destination, {
+    status: 307,
+    headers: { "Cache-Control": "no-store, max-age=0", "X-Robots-Tag": "noindex, nofollow" }
+  });
 }
