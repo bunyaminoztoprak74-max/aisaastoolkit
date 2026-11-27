@@ -12,6 +12,7 @@ interface MetaOptions {
   publishedTime?: string;
   modifiedTime?: string;
   keywords?: string[];
+  noIndex?: boolean;
 }
 
 export function buildMetadata(opts: MetaOptions): Metadata {
@@ -43,7 +44,7 @@ export function buildMetadata(opts: MetaOptions): Metadata {
       images:      [image],
       creator:     "@aisaastoolkit",
     },
-    robots: { index: true, follow: true },
+    robots: opts.noIndex ? { index: false, follow: true } : { index: true, follow: true },
   };
 }
 

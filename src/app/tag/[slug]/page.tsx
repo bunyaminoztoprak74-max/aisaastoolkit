@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: `Discover the top AI tools tagged "${tag.label}". ${tag.description} Find the best tools for your needs.`,
     path: `/tag/${slug}`,
     keywords: buildTagKeywords(tag.label),
+    noIndex: true,
   });
 }
 

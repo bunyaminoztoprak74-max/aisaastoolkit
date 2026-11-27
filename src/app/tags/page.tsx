@@ -9,6 +9,7 @@ export const metadata: Metadata = buildMetadata({
   description: "Browse AI tools by tag — filter by free plan, no-code, SEO, content marketing, automation, and 30+ other attributes.",
   path: "/tags",
   keywords: ["AI tool tags", "AI tool filters", "AI tools by feature", "AI tools by use case"],
+  noIndex: true,
 });
 
 const groups: { key: Tag["group"]; label: string; emoji: string }[] = [

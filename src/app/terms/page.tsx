@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Terms of Service | AISaaSToolkit",
   description: "Read the AISaaSToolkit terms of service for information about using our website and content.",
+  robots: { index: false, follow: true },
 };
 
 export default function TermsPage() {
