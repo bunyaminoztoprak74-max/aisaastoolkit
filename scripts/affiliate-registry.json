@@ -792,6 +792,83 @@
       "priority": "P1",
       "status": "published",
       "publishedAt": "2026-11-07T00:00:34.190Z"
+    },
+    {
+      "slug": "hostinger-vs-cloudways",
+      "type": "comparison",
+      "tool1Slug": "hostinger",
+      "tool2Slug": "cloudways",
+      "title": "Hostinger vs Cloudways (2026): KVM VPS Speed vs Managed Cloud Value",
+      "targetKeyword": "hostinger vs cloudways",
+      "priority": "P0",
+      "status": "published",
+      "publishedAt": "2026-11-27T15:13:04.481Z"
+    },
+    {
+      "slug": "hostinger-kvm-vps-review-2026",
+      "type": "blog",
+      "targetTool": "hostinger",
+      "title": "Hostinger KVM VPS Review 2026: Real Benchmarks for n8n, Docker & Python Bots",
+      "targetKeyword": "hostinger kvm vps review",
+      "priority": "P0",
+      "status": "queued"
+    },
+    {
+      "slug": "elevenlabs-vs-openai-tts",
+      "type": "comparison",
+      "tool1Slug": "elevenlabs",
+      "tool2Slug": "openai-tts",
+      "title": "ElevenLabs vs OpenAI TTS (2026): Voice Quality, Latency & API Cost Compared",
+      "targetKeyword": "elevenlabs vs openai tts",
+      "priority": "P0",
+      "status": "queued"
+    },
+    {
+      "slug": "make-com-vs-n8n-for-agencies-2026",
+      "type": "blog",
+      "targetTool": "make-com",
+      "title": "Make.com vs n8n for Automation Agencies (2026): Margin & Hosting Math",
+      "targetKeyword": "make.com vs n8n for agencies",
+      "priority": "P0",
+      "status": "queued"
+    },
+    {
+      "slug": "1password-vs-proton-pass",
+      "type": "comparison",
+      "tool1Slug": "1password",
+      "tool2Slug": "proton-pass",
+      "title": "1Password vs Proton Pass (2026): Enterprise Vaults vs Swiss Privacy",
+      "targetKeyword": "1password vs proton pass",
+      "priority": "P1",
+      "status": "queued"
+    },
+    {
+      "slug": "nordlayer-vs-cisco-anyconnect",
+      "type": "comparison",
+      "tool1Slug": "nordlayer",
+      "tool2Slug": "cisco-anyconnect",
+      "title": "NordLayer vs Cisco AnyConnect (2026): Cloud SASE vs Legacy Hardware VPN",
+      "targetKeyword": "nordlayer vs cisco anyconnect",
+      "priority": "P1",
+      "status": "queued"
+    },
+    {
+      "slug": "omneky-ai-ad-generator-pricing-2026",
+      "type": "blog",
+      "targetTool": "omneky",
+      "title": "Omneky Pricing & ROI Review 2026: Is AI Ad Creative Automation Worth It?",
+      "targetKeyword": "omneky pricing 2026",
+      "priority": "P1",
+      "status": "queued"
+    },
+    {
+      "slug": "best-ai-automation-stack-2026",
+      "type": "blog",
+      "targetTool": "make-com",
+      "title": "The Best AI Automation Stack for Solo Founders in 2026 (Under $40/mo)",
+      "targetKeyword": "best ai automation stack 2026",
+      "priority": "P0",
+      "status": "queued"
     }
   ]
 }

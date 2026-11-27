@@ -4776,6 +4776,69 @@ In 2026, Perplexity has expanded into voice search (iOS), shopping discovery, an
       "n8n"
     ]
   },
+
+  {
+    name: "Cloudways",
+    slug: "cloudways",
+    tagline: "Managed cloud hosting platform built on DigitalOcean, Vultr, and AWS",
+    description: "Cloudways simplifies cloud infrastructure management for WordPress, PHP, and WooCommerce sites.",
+    longDescription: "Cloudways provides a managed control layer over raw cloud infrastructure providers like DigitalOcean, Vultr, AWS, and Google Cloud, giving agencies staging, automated backups, and server scaling without sysadmin overhead.",
+    logo: "CW",
+    logoColor: "bg-indigo-600",
+    website: "https://www.cloudways.com/en/?id=2170350",
+    affiliateUrl: "https://www.cloudways.com/en/?id=2170350",
+    category: "developer-tools",
+    categories: [
+      "developer-tools"
+    ],
+    rating: 4.6,
+    reviewCount: 2800,
+    pricing: {
+      starting: "$11/mo",
+      hasFree: false,
+      tiers: [
+        {
+          name: "DO 1GB",
+          price: "$11",
+          period: "/month",
+          features: [
+            "1 GB RAM",
+            "25 GB NVMe",
+            "1 TB Bandwidth",
+            "3-day free trial"
+          ]
+        },
+        {
+          name: "DO 2GB",
+          price: "$24",
+          period: "/month",
+          features: [
+            "2 GB RAM",
+            "50 GB NVMe",
+            "2 TB Bandwidth",
+            "Managed stack"
+          ]
+        }
+      ]
+    },
+    pros: [
+      "3-day free trial with no credit card required",
+      "Pay-as-you-go monthly billing with zero renewal hike",
+      "Choice of DigitalOcean, Vultr, or AWS infrastructure"
+    ],
+    cons: [
+      "No email hosting or domain registration included",
+      "Higher cost per GB of RAM than unmanaged KVM VPS"
+    ],
+    bestFor: [
+      "WooCommerce stores",
+      "WordPress agencies"
+    ],
+    alternatives: [
+      "hostinger",
+      "siteground"
+    ]
+  },
 ];
 
 export function getToolBySlug(slug: string) {
