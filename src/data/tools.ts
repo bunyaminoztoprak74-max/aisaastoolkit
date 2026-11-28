@@ -4839,6 +4839,56 @@ In 2026, Perplexity has expanded into voice search (iOS), shopping discovery, an
       "siteground"
     ]
   },
+
+  {
+    name: "OpenAI TTS",
+    slug: "openai-tts",
+    tagline: "Developer speech synthesis API bundled inside the OpenAI platform",
+    description: "OpenAI Text-to-Speech provides straightforward REST speech synthesis with preset voices.",
+    longDescription: "OpenAI's TTS and Audio APIs enable developers already using GPT models to output spoken audio through simple REST endpoints using preset voice profiles.",
+    logo: "OA",
+    logoColor: "bg-slate-700",
+    website: "https://platform.openai.com",
+    affiliateUrl: "https://platform.openai.com",
+    category: "ai-voice",
+    categories: [
+      "ai-voice",
+      "developer-tools"
+    ],
+    rating: 4.1,
+    reviewCount: 1950,
+    pricing: {
+      starting: "Pay-as-you-go",
+      hasFree: false,
+      tiers: [
+        {
+          name: "API Usage",
+          price: "$0.015+",
+          period: "/1k chars",
+          features: [
+            "Preset voices",
+            "MP3/Opus/WAV output",
+            "REST endpoint"
+          ]
+        }
+      ]
+    },
+    pros: [
+      "Unified billing with GPT API keys",
+      "Simple SDK integration"
+    ],
+    cons: [
+      "No open self-serve custom voice cloning",
+      "Noticeably less expressive pacing on long-form content"
+    ],
+    bestFor: [
+      "Developers adding basic readout audio to GPT apps"
+    ],
+    alternatives: [
+      "elevenlabs",
+      "murf-ai"
+    ]
+  },
 ];
 
 export function getToolBySlug(slug: string) {

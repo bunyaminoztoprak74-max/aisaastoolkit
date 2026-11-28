@@ -822,7 +822,8 @@
       "title": "ElevenLabs vs OpenAI TTS (2026): Voice Quality, Latency & API Cost Compared",
       "targetKeyword": "elevenlabs vs openai tts",
       "priority": "P0",
-      "status": "queued"
+      "status": "published",
+      "publishedAt": "2026-11-28T00:00:23.596Z"
     },
     {
       "slug": "make-com-vs-n8n-for-agencies-2026",
