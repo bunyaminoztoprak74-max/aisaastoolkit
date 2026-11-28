@@ -4938,6 +4938,54 @@ In 2026, Perplexity has expanded into voice search (iOS), shopping discovery, an
       "bitwarden"
     ]
   },
+
+  {
+    name: "Cisco AnyConnect",
+    slug: "cisco-anyconnect",
+    tagline: "Enterprise remote access VPN client tied to Cisco firewall infrastructure",
+    description: "Cisco Secure Client (AnyConnect) connects remote endpoints to on-premise Cisco hardware.",
+    longDescription: "Cisco AnyConnect (now Cisco Secure Client) is an established enterprise VPN solution designed around physical and virtual Cisco firewall appliances.",
+    logo: "CA",
+    logoColor: "bg-sky-700",
+    website: "https://www.cisco.com",
+    affiliateUrl: "https://www.cisco.com",
+    category: "saas-security",
+    categories: [
+      "saas-security"
+    ],
+    rating: 4,
+    reviewCount: 1400,
+    pricing: {
+      starting: "Enterprise Quote",
+      hasFree: false,
+      tiers: [
+        {
+          name: "Plus / Apex",
+          price: "Custom",
+          period: "/quote",
+          features: [
+            "ASA/FTD appliance required",
+            "Posture assessment"
+          ]
+        }
+      ]
+    },
+    pros: [
+      "Deep integration inside existing Cisco networks",
+      "Mature enterprise posture controls"
+    ],
+    cons: [
+      "Requires hardware or virtual appliance management",
+      "Slower deployment and higher IT maintenance cost"
+    ],
+    bestFor: [
+      "Fortune 500 networks standardized on Cisco hardware"
+    ],
+    alternatives: [
+      "nordlayer",
+      "twingate"
+    ]
+  },
 ];
 
 export function getToolBySlug(slug: string) {
