@@ -4889,6 +4889,55 @@ In 2026, Perplexity has expanded into voice search (iOS), shopping discovery, an
       "murf-ai"
     ]
   },
+
+  {
+    name: "Proton Pass",
+    slug: "proton-pass",
+    tagline: "Open-source Swiss-hosted password manager with hide-my-email aliases",
+    description: "Proton Pass combines open-source password storage with email aliasing under Swiss privacy protection.",
+    longDescription: "Built by Proton AG in Switzerland, Proton Pass encrypts credentials and offers SimpleLogin-powered email aliases for privacy-focused personal users.",
+    logo: "PP",
+    logoColor: "bg-violet-600",
+    website: "https://proton.me/pass",
+    affiliateUrl: "https://proton.me/pass",
+    category: "saas-security",
+    categories: [
+      "saas-security"
+    ],
+    rating: 4.4,
+    reviewCount: 1650,
+    pricing: {
+      starting: "Free / $2.99/mo",
+      hasFree: true,
+      tiers: [
+        {
+          name: "Free",
+          price: "$0",
+          period: "/mo",
+          features: [
+            "Unlimited logins",
+            "10 hide-my-email aliases"
+          ]
+        }
+      ]
+    },
+    pros: [
+      "Swiss privacy jurisdiction",
+      "Generous free tier",
+      "Built-in email aliases"
+    ],
+    cons: [
+      "Lacks 1Password SSH agent and mature DevOps CLI",
+      "Smaller enterprise compliance ecosystem"
+    ],
+    bestFor: [
+      "Individual privacy enthusiasts"
+    ],
+    alternatives: [
+      "1password",
+      "bitwarden"
+    ]
+  },
 ];
 
 export function getToolBySlug(slug: string) {

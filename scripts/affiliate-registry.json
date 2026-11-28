@@ -843,7 +843,8 @@
       "title": "1Password vs Proton Pass (2026): Enterprise Vaults vs Swiss Privacy",
       "targetKeyword": "1password vs proton pass",
       "priority": "P1",
-      "status": "queued"
+      "status": "published",
+      "publishedAt": "2026-11-28T12:00:24.020Z"
     },
     {
       "slug": "nordlayer-vs-cisco-anyconnect",
