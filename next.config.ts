@@ -20,7 +20,7 @@ const nextConfig: NextConfig = {
       { source: "/compare/zapier-vs-make-com", destination: "/compare/make-vs-zapier", permanent: true },
       { source: "/blog/best-press-release-distribution-services-2026", destination: "/blog/best-press-release-distribution-services", permanent: true },
       // Fix 404: old /best/tag-* URL structure no longer exists
-      { source: "/best/tag-:tag*", destination: "/best", permanent: true },
+      { source: "/best/:slug(tag-.+)", destination: "/best", permanent: true },
       // Official CJ Web & YouTube Property Redirects (High-EPC Black Friday 2026 Links)
       { source: "/vpn", destination: "https://www.jdoqocy.com/click-101761541-13795051", permanent: false },
       { source: "/pass", destination: "https://www.jdoqocy.com/click-101761541-17262576", permanent: false },
