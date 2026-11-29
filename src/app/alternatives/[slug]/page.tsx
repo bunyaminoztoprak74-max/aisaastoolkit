@@ -5,6 +5,7 @@ import { allTools, getToolBySlug } from "@/data/tools";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { buildBreadcrumbSchema, buildFAQSchema } from "@/lib/schema";
 import { ALTERNATIVES_MAP } from "@/data/alternatives";
+import { comparisons } from "@/data/comparisons";
 
 interface Props { params: Promise<{ slug: string }> }
 
@@ -37,6 +38,12 @@ export default async function AlternativesPage({ params }: Props) {
 
   const altSlugs = ALTERNATIVES_MAP[slug] || [];
   const alternatives = altSlugs.map(s => getToolBySlug(s)).filter(Boolean) as (typeof allTools[number])[];
+  const matchedComparison = alternatives
+    .map(alt => comparisons.find(c =>
+      (c.tool1Slug === tool.slug && c.tool2Slug === alt.slug) ||
+      (c.tool1Slug === alt.slug && c.tool2Slug === tool.slug)
+    ))
+    .find(Boolean);
 
   const breadcrumbSchema = buildBreadcrumbSchema([
     { label: "Tools", href: "/tools" },
@@ -127,9 +134,9 @@ export default async function AlternativesPage({ params }: Props) {
             <p className="text-muted-foreground mb-4">Read our full review of {tool.name} and compare it directly with the top alternative.</p>
             <div className="flex gap-3 justify-center">
               <Link href={`/reviews/${tool.slug}`} className="font-medium text-white bg-primary hover:bg-primary/90 px-5 py-2.5 rounded-lg transition-colors">Read {tool.name} Review</Link>
-              {alternatives[0] && (
-                <Link href={`/compare/${tool.slug}-vs-${alternatives[0].slug}`} className="font-medium text-primary border border-primary hover:bg-primary/5 px-5 py-2.5 rounded-lg transition-colors">
-                  Compare {tool.name} vs {alternatives[0].name}
+              {matchedComparison && (
+                <Link href={`/compare/${matchedComparison.slug}`} className="font-medium text-primary border border-primary hover:bg-primary/5 px-5 py-2.5 rounded-lg transition-colors">
+                  {matchedComparison.title}
                 </Link>
               )}
             </div>

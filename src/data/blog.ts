@@ -4963,7 +4963,7 @@ export const allBlogPosts: BlogPost[] = [
 <h3>Is NotebookLM good for studying or exam prep?</h3>
 <p>Yes — upload lecture notes or textbook chapters, generate study guides or quiz questions, and use Audio Overview for on-the-go revision, all tied back to exact source pages.</p>
 
-<p style="margin-top:20px;font-size:13px;color:#6b7280"><em>See also our <a href="/blog/best-ai-marketing-tools-2026">Best AI Tools 2026</a> roundup, <a href="/blog/elevenlabs-review-2026">ElevenLabs review</a> for standalone AI voice/podcast generation, and <a href="/blog/claude-vs-chatgpt">Claude vs ChatGPT</a> for general-purpose AI assistant comparisons. Published August 26, 2026.</em></p>`,
+<p style="margin-top:20px;font-size:13px;color:#6b7280"><em>See also our <a href="/blog/best-ai-marketing-tools-2026">Best AI Tools 2026</a> roundup, <a href="/blog/elevenlabs-review-2026">ElevenLabs review</a> for standalone AI voice/podcast generation, and <a href="/blog/chatgpt-vs-claude-2026">Claude vs ChatGPT</a> for general-purpose AI assistant comparisons. Published August 26, 2026.</em></p>`,
     category: "AI Productivity",
     emoji: "📓",
     authorSlug: "sarah-chen",

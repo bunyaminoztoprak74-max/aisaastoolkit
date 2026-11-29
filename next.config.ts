@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
       // Official CJ Web & YouTube Property Redirects (High-EPC Black Friday 2026 Links)
       { source: "/vpn", destination: "https://www.jdoqocy.com/click-101761541-13795051", permanent: false },
       { source: "/pass", destination: "https://www.jdoqocy.com/click-101761541-17262576", permanent: false },
-      { source: "/vps", destination: "https://www.dpbolvw.net/click-101761537-17112430", permanent: false },
+      { source: "/vps", destination: "https://www.dpbolvw.net/click-101761541-17112430", permanent: false },
       { source: "/surfshark", destination: "https://www.jdoqocy.com/click-101761541-15438547", permanent: false },
       { source: "/webinar", destination: "https://www.kqzyfj.com/click-101761541-17217347", permanent: false },
       { source: "/go/nordvpn", destination: "https://www.jdoqocy.com/click-101930714-13795051?sid=cardbook_yt_nordvpn", permanent: false },

@@ -25,6 +25,7 @@ import { buildMetadata, buildToolKeywords } from "@/lib/seo";
 import { buildReviewSchema, buildFAQSchema, buildBreadcrumbSchema } from "@/lib/schema";
 import { getRelatedToolsScored, getContentSuggestions } from "@/lib/related";
 import { ALTERNATIVES_MAP } from "@/data/alternatives";
+import { comparisons } from "@/data/comparisons";
 
 const badgeVariantMap: Record<string, "recommended" | "best-value" | "trending" | "new" | "editor-choice"> = {
   recommended: "recommended", "best-value": "best-value", trending: "trending", new: "new", "editor-choice": "editor-choice",
@@ -65,9 +66,13 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
   const tool = getToolBySlug(slug);
   if (!tool) notFound();
 
-  const relatedTools   = getRelatedToolsScored(slug, 4);
-  const suggestions    = getContentSuggestions(slug, 6);
-  const author         = tool.authorSlug ? getAuthorBySlug(tool.authorSlug) : undefined;
+  const relatedTools    = getRelatedToolsScored(slug, 4);
+  const suggestions     = getContentSuggestions(slug, 6);
+  const author          = tool.authorSlug ? getAuthorBySlug(tool.authorSlug) : undefined;
+  const toolComparisons = comparisons.filter((c) => c.tool1Slug === slug || c.tool2Slug === slug);
+  const validAlternatives = (tool.alternatives ?? [])
+    .map((alt) => getToolBySlug(alt))
+    .filter((t): t is NonNullable<typeof t> => Boolean(t));
 
   // Build all schemas
   const reviewSchema     = buildReviewSchema(tool);
@@ -207,6 +212,11 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
               toolName={tool.name}
               affiliateUrl={tool.affiliateUrl}
             />
+            <p className="text-sm -mt-8">
+              <Link href={`/pricing/${tool.slug}`} className="font-medium text-primary hover:underline">
+                View detailed {tool.name} 2026 pricing tiers &amp; free plan FAQ →
+              </Link>
+            </p>
 
             {/* Best for */}
             <section id="best-for">
@@ -228,16 +238,29 @@ export default async function ReviewPage({ params }: { params: Promise<{ slug: s
                 Not sure {tool.name} is right for you? Here are some worthy alternatives:
               </p>
               <div className="flex flex-wrap gap-2">
-                {(tool.alternatives ?? []).map((alt) => (
+                {validAlternatives.map((alt) => (
                   <Link
-                    key={alt}
-                    href={`/reviews/${alt}`}
-                    className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-medium hover:border-primary/50 hover:text-primary transition-colors capitalize"
+                    key={alt.slug}
+                    href={`/reviews/${alt.slug}`}
+                    className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-medium hover:border-primary/50 hover:text-primary transition-colors"
                   >
-                    {alt.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())} →
+                    {alt.name} →
                   </Link>
                 ))}
               </div>
+              {toolComparisons.length > 0 && (
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {toolComparisons.map((comp) => (
+                    <Link
+                      key={comp.slug}
+                      href={`/compare/${comp.slug}`}
+                      className="rounded-lg border border-primary/30 bg-primary/5 px-3 py-1.5 text-xs font-medium text-primary hover:bg-primary/10 transition-colors"
+                    >
+                      {comp.title} →
+                    </Link>
+                  ))}
+                </div>
+              )}
               {ALTERNATIVES_MAP[tool.slug] && (
                 <p className="mt-4 text-sm">
                   <Link
