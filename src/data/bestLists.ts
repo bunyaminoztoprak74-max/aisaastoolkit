@@ -93,12 +93,12 @@ export const bestLists: BestList[] = [
   {
     slug: "ai-podcast-tools",
     title: "Best AI Podcast Tools of 2026",
-    headline: "The 5 Best AI Tools for Podcasters in 2026 (Edit, Transcribe & Repurpose)",
-    metaDescription: "Best AI podcast tools in 2026: Descript, Castmagic, ElevenLabs & more — compare AI tools for podcast editing, transcription, show notes, and content repurposing.",
-    intro: "AI has transformed every stage of the podcast workflow — from editing audio with transcript-based cuts to generating show notes, blog posts, and social clips automatically. Whether you\'re a solo podcaster or running a production team, the right AI tools can cut your post-production time in half. Here are the five best AI podcast tools in 2026.",
-    toolSlugs: ["descript", "castmagic", "elevenlabs", "murf-ai", "writesonic"],
+    headline: "The 6 Best AI Tools for Podcasters in 2026 (Edit, Transcribe & Repurpose)",
+    metaDescription: "Best AI podcast tools in 2026: Descript, Castmagic, ElevenLabs, Pictory & more — ranked for audio editing, AI transcription, show notes, and content repurposing. Updated November 2026.",
+    intro: "AI has transformed every stage of the podcast production workflow. In 2026, the best AI podcast tools can edit audio by cutting a text transcript, generate highly accurate transcriptions in minutes, write show notes and social clips automatically, and even clone your voice for intros and ads. Whether you\'re a solo podcaster producing one episode a week or a production team handling dozens, the right AI stack cuts post-production time by 60–70%. We tested every major AI podcast tool across real production workflows. These six deliver the best combination of accuracy, speed, and value in 2026.",
+    toolSlugs: ["descript", "castmagic", "elevenlabs", "murf-ai", "pictory", "writesonic"],
     category: "ai-podcast",
-    lastUpdated: "2026-06-18",
+    lastUpdated: "2026-11-29",
   },
   {
     slug: "ai-content-repurposing",

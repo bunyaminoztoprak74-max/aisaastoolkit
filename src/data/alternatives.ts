@@ -25,7 +25,7 @@ export const ALTERNATIVES_MAP: Record<string, string[]> = {
   "1password": ["nordlayer"],
   nordlayer: ["1password"],
   hostinger: ["canva-ai"],
-  teamviewer: ["notion-ai"],
+  teamviewer: ["notion-ai", "make-com", "1password"],
   deepseek: ["chatgpt", "claude", "gemini", "perplexity"],
   "github-copilot": ["cursor", "v0-vercel", "chatgpt", "claude"],
   "otter-ai": ["descript", "castmagic", "murf-ai"],
