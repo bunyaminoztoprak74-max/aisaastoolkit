@@ -8,7 +8,7 @@ import { ALTERNATIVES_MAP } from "@/data/alternatives";
 import { BLUEPRINTS } from "@/data/blueprints";
 
 const BASE_URL = "https://aisaastoolkit.com";
-const LAST_RELEASE_DATE = "2026-11-27";
+const LAST_RELEASE_DATE = "2026-11-29";
 
 type ChangeFreq = "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
 
@@ -58,7 +58,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((t) => Object.hasOwn(ALTERNATIVES_MAP, t.slug))
       .map((t) => entry(`/alternatives/${t.slug}`, 0.75, "monthly", t.lastUpdated)),
 
-    // Pricing pages
-    ...tools.map((t) => entry(`/pricing/${t.slug}`, 0.8, "monthly", t.lastUpdated)),
+    // Pricing pages — only include tools with structured pricing tiers (avoids thin pages)
+    ...tools
+      .filter((t) => (t.pricingTiers ?? t.pricing?.tiers ?? []).length >= 2)
+      .map((t) => entry(`/pricing/${t.slug}`, 0.8, "monthly", t.lastUpdated)),
   ];
 }

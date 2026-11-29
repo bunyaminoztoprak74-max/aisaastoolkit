@@ -36,4 +36,5 @@ export const ALTERNATIVES_MAP: Record<string, string[]> = {
   "runway-ml": ["pictory", "canva-ai", "midjourney"],
   quillbot: ["grammarly", "writesonic", "chatgpt"],
   "dall-e-3": ["midjourney", "canva-ai", "adcreative-ai"],
+  "suno-ai": ["elevenlabs", "murf-ai", "descript"],
 };
