@@ -159,6 +159,33 @@ export default async function BlogPostPage({ params }: Props) {
           )}
         </article>
       </div>
+
+      {/* High-EPC Intent-Matched Sticky Conversion Bar */}
+      {(() => {
+        const s = `${post.slug} ${post.category}`.toLowerCase();
+        const offer = s.includes("vpn") || s.includes("security") || s.includes("privacy")
+          ? { label: "🛡️ NordVPN 2026 Deal (Up to 74% Off)", cta: "Claim NordVPN →", href: "/vpn" }
+          : s.includes("pass")
+            ? { label: "🔐 NordPass Zero-Knowledge Vault", cta: "Check NordPass →", href: "/pass" }
+            : s.includes("make") || s.includes("n8n") || s.includes("vps") || s.includes("automation") || s.includes("coding") || s.includes("cursor")
+              ? { label: "⚡ Self-Host AI & n8n on NVMe KVM VPS", cta: "Hostinger VPS Deal →", href: "/go/hostinger-vps" }
+              : { label: "🚀 Launch Your Site Free — Hostinger AI Trial", cta: "Start Free Trial →", href: "/go/hostinger-trial" };
+        return (
+          <div className="fixed bottom-0 inset-x-0 z-40 bg-background/95 backdrop-blur border-t border-border px-4 py-3 shadow-2xl">
+            <div className="container mx-auto max-w-4xl flex items-center justify-between gap-3">
+              <p className="text-xs sm:text-sm font-bold text-foreground truncate">{offer.label}</p>
+              <a
+                href={offer.href}
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+                className="flex-shrink-0 rounded-lg bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition-opacity"
+              >
+                {offer.cta}
+              </a>
+            </div>
+          </div>
+        );
+      })()}
     </div>
   );
 }
