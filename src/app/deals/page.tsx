@@ -58,7 +58,22 @@ export default function DealsPage() {
           })}
         </div>
 
-        <div className="mt-12 text-center text-sm text-muted-foreground">
+        <div className="mt-12 rounded-2xl border border-border bg-card p-6">
+          <h2 className="text-lg font-bold text-foreground mb-3">Compare Full 2026 Pricing &amp; Reviews Before Buying</h2>
+          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-2.5 text-sm">
+            <Link href="/blog/nordpass-review-2026" className="text-primary hover:underline">NordPass Review 2026 (56% OFF) →</Link>
+            <Link href="/blog/hostinger-vps-pricing-guide-2026" className="text-primary hover:underline">Hostinger KVM VPS Pricing 2026 →</Link>
+            <Link href="/blog/hostinger-pricing-guide-2026" className="text-primary hover:underline">Hostinger Pricing &amp; Renewals →</Link>
+            <Link href="/blog/make-com-templates" className="text-primary hover:underline">15 Free Make.com Templates →</Link>
+            <Link href="/blog/make-com-pricing-guide-2026" className="text-primary hover:underline">Make.com Pricing &amp; Ops Math →</Link>
+            <Link href="/blog/elevenlabs-pricing-2026" className="text-primary hover:underline">ElevenLabs Pricing (All 6 Plans) →</Link>
+            <Link href="/pricing/cursor" className="text-primary hover:underline">Cursor AI Pricing 2026 →</Link>
+            <Link href="/pricing/perplexity" className="text-primary hover:underline">Perplexity Pro Pricing 2026 →</Link>
+            <Link href="/blog/best-press-release-distribution-services" className="text-primary hover:underline">Best Press Release Services 2026 →</Link>
+          </div>
+        </div>
+
+        <div className="mt-10 text-center text-sm text-muted-foreground">
           <p>All deals are verified by our team. Some links are affiliate links — <Link href="/affiliate-disclosure" className="underline">see our disclosure</Link>. Deals and pricing are subject to change.</p>
         </div>
       </div>

@@ -21,13 +21,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const tool = getToolBySlug(slug);
   if (!tool) return {};
+  const startPrice = tool.pricing?.starting ?? tiersStartingPrice(tool);
+  const freeTag = tool.pricing?.hasFree ? "Free Plan + Paid Tiers" : "All Plans & Limits";
   return {
-    title: `${tool.name} Pricing 2026: Plans, Cost & Free Option`,
-    description: `${tool.name} pricing starts at ${tool.pricing?.starting ?? tiersStartingPrice(tool)}. Compare every 2026 plan, free option, limits and best-value tier before you subscribe.`,
+    title: `${tool.name} Pricing 2026: ${freeTag} (From ${startPrice})`,
+    description: `${tool.name} 2026 pricing starts at ${startPrice}. Compare every plan, ${tool.pricing?.hasFree ? "free tier limits, " : ""}hidden fees, and the best-value option before subscribing.`,
     alternates: { canonical: `https://aisaastoolkit.com/pricing/${slug}` },
     openGraph: {
-      title: `${tool.name} Pricing 2026: All Plans Compared`,
-      description: `Compare all ${tool.name} pricing plans. Find the best option for your budget and use case.`,
+      title: `${tool.name} Pricing 2026: All Plans Compared (From ${startPrice})`,
+      description: `Compare all ${tool.name} pricing plans starting at ${startPrice}. Find the best option for your budget and use case.`,
       url: `https://aisaastoolkit.com/pricing/${slug}`,
     },
   };
@@ -85,7 +87,7 @@ export default async function PricingPage({ params }: Props) {
               </div>
               <div>
                 <h1 className="text-3xl font-bold text-foreground">{tool.name} Pricing 2026</h1>
-                <p className="text-muted-foreground">All plans compared &mdash; updated {tool.lastTestedDate ?? tool.lastUpdated ?? "June 2026"}</p>
+                <p className="text-muted-foreground">All plans compared &mdash; updated {tool.lastTestedDate ?? tool.lastUpdated ?? "December 2026"}</p>
               </div>
             </div>
             <p className="text-lg text-muted-foreground">{tool.tagline}</p>
