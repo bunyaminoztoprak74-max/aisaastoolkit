@@ -3895,7 +3895,7 @@ In 2026, Perplexity has expanded into voice search (iOS), shopping discovery, an
     logo: "NO",
     logoColor: "bg-gray-600",
     website: "https://nordvpn-teams.com",
-    affiliateUrl: "https://nordvpn-teams.com",
+    affiliateUrl: "https://www.anrdoezrs.net/click-101761541-15041895",
     category: "saas-security",
     categories: [
       "saas-security"
@@ -4459,7 +4459,7 @@ In 2026, Perplexity has expanded into voice search (iOS), shopping discovery, an
     logo: "NO",
     logoColor: "bg-gray-600",
     website: "https://nordpass.com",
-    affiliateUrl: "https://nordpass.com",
+    affiliateUrl: "https://www.jdoqocy.com/click-101761541-17262576",
     category: "saas-security",
     categories: [
       "saas-security"

@@ -4431,7 +4431,7 @@ export const allBlogPosts: BlogPost[] = [
 <ul style="margin:0 0 12px 0;padding-left:20px;font-size:14px;line-height:1.8">
 <li><strong>Rating:</strong> 4.7/5 — Best value audited password manager for individuals &amp; teams</li>
 <li><strong>Encryption:</strong> XChaCha20 zero-knowledge architecture + full Passkey sync</li>
-<li><strong>Best Deal:</strong> <a href="/go/nordpass" rel="nofollow noopener sponsored" target="_blank">Claim up to 56% OFF NordPass + 3 Months Free →</a></li>
+<li><strong>Best Deal:</strong> <a href="https://www.jdoqocy.com/click-101761541-17262576" rel="nofollow noopener sponsored" target="_blank">Claim up to 56% OFF NordPass + 3 Months Free →</a></li>
 </ul>
 </div>
 <h2>What Is NordPass?</h2>

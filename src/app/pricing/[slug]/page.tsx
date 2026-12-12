@@ -220,6 +220,49 @@ export default async function PricingPage({ params }: Props) {
             </div>
           )}
 
+          {!deal && (
+            <section className="rounded-xl border border-amber-300/60 dark:border-amber-700/60 bg-amber-50/70 dark:bg-amber-900/10 p-6 mb-8">
+              <p className="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-300 mb-1">
+                Verified 2026 AI &amp; Dev Stack Partner Deals
+              </p>
+              <h2 className="text-lg font-bold text-foreground mb-3">
+                Save on Hosting, Security &amp; Automation Alongside {tool.name}
+              </h2>
+              <div className="grid sm:grid-cols-3 gap-3">
+                <a
+                  href="https://www.dpbolvw.net/click-101761541-17112430"
+                  target="_blank"
+                  rel="nofollow noopener sponsored"
+                  className="rounded-lg border border-border bg-card p-4 hover:border-primary/60 transition-colors"
+                >
+                  <p className="font-bold text-sm text-foreground">Hostinger KVM VPS</p>
+                  <p className="text-xs text-muted-foreground mt-1">NVMe servers from $4.99/mo for n8n, Docker &amp; AI apps</p>
+                  <span className="inline-block text-xs font-semibold text-primary mt-2">Claim VPS Deal →</span>
+                </a>
+                <a
+                  href="https://www.jdoqocy.com/click-101761541-17262576"
+                  target="_blank"
+                  rel="nofollow noopener sponsored"
+                  className="rounded-lg border border-border bg-card p-4 hover:border-primary/60 transition-colors"
+                >
+                  <p className="font-bold text-sm text-foreground">NordPass (56% OFF)</p>
+                  <p className="text-xs text-muted-foreground mt-1">XChaCha20 vault + Passkeys + 3 months free</p>
+                  <span className="inline-block text-xs font-semibold text-primary mt-2">Get 56% OFF →</span>
+                </a>
+                <a
+                  href="https://www.anrdoezrs.net/click-101761541-17036393"
+                  target="_blank"
+                  rel="nofollow noopener sponsored"
+                  className="rounded-lg border border-border bg-card p-4 hover:border-primary/60 transition-colors"
+                >
+                  <p className="font-bold text-sm text-foreground">1Password for Devs</p>
+                  <p className="text-xs text-muted-foreground mt-1">SSH keys, CLI &amp; team secrets — 14-day free trial</p>
+                  <span className="inline-block text-xs font-semibold text-primary mt-2">Start Free Trial →</span>
+                </a>
+              </div>
+            </section>
+          )}
+
           <div className="bg-gradient-to-r from-primary/10 to-blue-600/10 border border-primary/20 rounded-xl p-8 text-center">
             <h3 className="text-xl font-bold text-foreground mb-2">Ready to get started with {tool.name}?</h3>
             <p className="text-muted-foreground mb-5">
