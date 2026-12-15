@@ -18,6 +18,8 @@ const TOP_2026_GUIDES = [
   { href: "/pricing/cursor", label: "Cursor AI Pricing 2026: Free vs Pro Plans" },
   { href: "/blog/elevenlabs-pricing-2026", label: "ElevenLabs Pricing 2026: All 6 Plans Compared" },
   { href: "/pricing/perplexity", label: "Perplexity AI Pricing 2026: Free vs Pro" },
+  { href: "/blog/best-ai-seo-tools-2026", label: "6 Best AI SEO Tools 2026 (Free + Paid Tested)" },
+  { href: "/blog/best-vibe-coding-tools-2026", label: "Best Vibe Coding Tools 2026: Lovable vs Bolt vs Cursor" },
   { href: "/blog/best-press-release-distribution-services", label: "7 Best Press Release Distribution Services 2026" },
 ];
 
