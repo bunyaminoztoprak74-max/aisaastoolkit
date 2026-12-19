@@ -18,7 +18,7 @@ export const ALTERNATIVES_MAP: Record<string, string[]> = {
   descript: ["castmagic", "elevenlabs", "pictory"],
   castmagic: ["descript", "writesonic", "pictory"],
   "notion-ai": ["chatgpt", "claude", "gamma"],
-  gamma: ["notion-ai", "chatgpt"],
+  gamma: ["canva-ai", "notion-ai", "chatgpt", "hostinger"],
   ubersuggest: ["perplexity", "jasper"],
   mailchimp: ["jasper", "adcreative-ai"],
   omneky: ["adcreative-ai", "canva-ai"],

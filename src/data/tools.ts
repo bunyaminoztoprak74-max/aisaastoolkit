@@ -1548,8 +1548,8 @@ export const tools: Tool[] = [
         answer: "Yes. Gamma supports real-time collaboration, comments, and shared workspaces on all paid plans.",
       },
     ],
-    alternatives: ["canva-ai", "notion-ai"],
-    lastUpdated: "2026-06-18",
+    alternatives: ["canva-ai", "notion-ai", "hostinger"],
+    lastUpdated: "2026-12-19",
   },
 
   // ── AdCreative.ai ──────────────────────────────────────────────────────────
