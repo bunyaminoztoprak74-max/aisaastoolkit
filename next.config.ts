@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
       { source: "/compare/make-com-vs-zapier", destination: "/compare/make-vs-zapier", permanent: true },
       { source: "/compare/zapier-vs-make-com", destination: "/compare/make-vs-zapier", permanent: true },
       { source: "/blog/best-press-release-distribution-services-2026", destination: "/blog/best-press-release-distribution-services", permanent: true },
+      // Consolidate high-impression duplicate blog slugs to stop keyword cannibalization
+      { source: "/blog/make-com-pricing-guide-2026", destination: "/blog/make-com-pricing", permanent: true },
+      { source: "/blog/elevenlabs-pricing-guide-2026", destination: "/blog/elevenlabs-pricing-2026", permanent: true },
+      { source: "/blog/best-elevenlabs-alternatives-2026", destination: "/blog/elevenlabs-alternatives-2026", permanent: true },
       // Fix 404: old /best/tag-* URL structure no longer exists
       { source: "/best/:slug(tag-.+)", destination: "/best", permanent: true },
       // Official CJ Web & YouTube Property Redirects (High-EPC Black Friday 2026 Links)

@@ -8,7 +8,12 @@ import { ALTERNATIVES_MAP } from "@/data/alternatives";
 import { BLUEPRINTS } from "@/data/blueprints";
 
 const BASE_URL = "https://aisaastoolkit.com";
-const LAST_RELEASE_DATE = "2026-11-29";
+const LAST_RELEASE_DATE = "2026-12-20";
+const REDIRECTED_BLOG_SLUGS = new Set([
+  "make-com-pricing-guide-2026",
+  "elevenlabs-pricing-guide-2026",
+  "best-elevenlabs-alternatives-2026",
+]);
 
 type ChangeFreq = "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
 
@@ -50,8 +55,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Category pages
     ...categories.map((c) => entry(`/category/${c.slug}`, 0.8, "weekly")),
 
-    // Blog posts
-    ...allBlogPosts.map((p) => entry(`/blog/${p.slug}`, 0.8, "monthly", p.updatedAt)),
+    // Blog posts (exclude 301-redirected duplicates to prevent cannibalization)
+    ...allBlogPosts
+      .filter((p) => !REDIRECTED_BLOG_SLUGS.has(p.slug))
+      .map((p) => entry(`/blog/${p.slug}`, 0.8, "monthly", p.updatedAt)),
 
     // Alternatives pages
     ...tools
